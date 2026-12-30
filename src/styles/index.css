@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 17px;
+    overflow-anchor: auto;
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    background-color: #ffffff;
+    color: #0e2433;
+  }
+
+  @media (min-width: 768px) {
+    html {
+      font-size: 18.5px;
+    }
+  }
+
+  body {
+    background-color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #1e5b37;
+    outline-offset: 2px;
+  }
+}
+
+.mv-lesson-banner {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(110deg, #0f562c 0%, #16733b 52%, #1fb155 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    0 10px 24px -10px rgba(15, 86, 44, 0.45);
+}
+
+/* Glossy tactile card tabs matching Virtual Chemistry Lab */
+.mv-pill-active {
+  background: linear-gradient(180deg, #176d3b 0%, #10552d 100%) !important;
+  color: #ffffff !important;
+  border: 1px solid #0e4a27 !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 8px 18px -6px rgba(16, 85, 45, 0.42) !important;
+}
+
+.mv-pill-glass {
+  background: #ffffff !important;
+  color: #0e2433 !important;
+  border: 1.5px solid #d7ebde !important;
+  box-shadow: 0 2px 8px rgba(14, 36, 51, 0.04);
+}
+
+.mv-pill-glass:hover {
+  transform: translateY(-1px);
+  border-color: #16733b !important;
+  box-shadow: 0 6px 14px -4px rgba(16, 85, 45, 0.16);
+}
+
+.mv-glass-strip {
+  background: #ffffff;
+  border: 1px solid #d7ebde;
+  box-shadow: 0 3px 12px -4px rgba(14, 36, 51, 0.06);
+}
+
+/* Explicit safety utilities guaranteeing active buttons never render white-on-white */
+.bg-mv-forest {
+  background-color: #10552d !important;
+}
+.bg-mv-labBg {
+  background-color: #eef9f2 !important;
+}
+.text-mv-forest {
+  color: #10552d !important;
+}
+
+/* Clean rounded sliders matching screenshot Controls card */
+input[type='range'].mv-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 7px;
+  border-radius: 9999px;
+  background: #dce5e0;
+  cursor: pointer;
+}
+
+input[type='range'].mv-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #6c7a83;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(14, 36, 51, 0.25);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type='range'].mv-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: #1e5b37;
+}
+
+input[type='range'].mv-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #6c7a83;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(14, 36, 51, 0.25);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
